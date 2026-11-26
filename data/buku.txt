@@ -1,0 +1,10 @@
+5|Atomic Habits|James Clear|2018|3|3
+3|Negeri 5 Menara|Ahmad Fuadi|2009|2|2
+8|Clean Code|Robert C. Martin|2008|2|2
+2|Bumi Manusia|Pramoedya Ananta Toer|1980|2|2
+4|Filosofi Teras|Henry Manampiring|2018|4|4
+7|Homo Deus|Yuval Noah Harari|2015|1|1
+10|The C Programming Language|Kernighan & Ritchie|1978|2|2
+1|Laskar Pelangi|Andrea Hirata|2005|3|3
+6|Sapiens|Yuval Noah Harari|2011|2|2
+9|Introduction to Algorithms|Cormen et al.|2022|1|1
