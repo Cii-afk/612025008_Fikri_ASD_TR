@@ -1,4 +1,4 @@
-# PUSTAKAKU - Sistem Manajemen Perpustakaan Mini
+# Sistem Manajemen Perpustakaan Mini
 
 - **Nama** : Muhammad Fikri Rasyid Setiawan
 - **NIM**  : 612025008
